@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AutoItemRestock/AutoItemRestock.vcxproj" Id="34b1db4b-f859-4599-970e-b88451e07ed9" />
+</Solution>
